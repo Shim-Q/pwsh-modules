@@ -1,0 +1,1 @@
+Keeps this folder in git, remove it when you add the first module.

@@ -11,5 +11,6 @@ Versions follow semantic versioning:
 
 ## Unreleased
 
+- Every pull request to `main` is validated on GitHub with the shared workflow of code-validation.
 - The README describes the main-only branch model instead of the dev, release and hotfix branches.
 - First version.

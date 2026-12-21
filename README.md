@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shim-Q/.github/main/profile/logo-dark.svg">
+  <img alt="Shim-Q" src="https://raw.githubusercontent.com/Shim-Q/.github/main/profile/logo-light.svg" width="200">
+</picture>
+
 # PowerShell modules
 
 The shared PowerShell modules of the team. Every folder in `src/modules_raw` is the source of one module. The module build turns

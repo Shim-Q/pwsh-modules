@@ -68,7 +68,12 @@ the build on your own machine. The GUID of a module is derived from its name, so
 
 ## Development strategy
 
-New functionality is built in a feature branch. To keep untested code out of production, it is first merged into `dev`. From
-`dev` it is merged into `main` through a `release` branch. A bug fix goes through a `hotfix` branch into both `dev` and `main`.
+`main` is the only long-lived branch. It always holds the latest tested code.
 
-All code is merged with an approved pull request. Do not push directly to `main` or `dev`.
+1. Create a short-lived branch from `main` for every change, for example `add-storage-tools`.
+2. Add one line under Unreleased in `CHANGELOG.md` that says what changed.
+3. Open a pull request to `main`. The code validation has to pass and the pull request needs an approval.
+4. The pull request is squash merged, so every change is one commit on `main`, and the branch is deleted.
+
+Do not push directly to `main`. A release is a tag on `main`, like `v1.2.0`, with a GitHub release; see `CHANGELOG.md` for the
+version numbers.

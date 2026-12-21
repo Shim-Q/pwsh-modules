@@ -11,4 +11,5 @@ Versions follow semantic versioning:
 
 ## Unreleased
 
+- The README describes the main-only branch model instead of the dev, release and hotfix branches.
 - First version.

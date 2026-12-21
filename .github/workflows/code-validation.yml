@@ -1,0 +1,15 @@
+# Validates every pull request to main with the rules of code-validation, see "Use it on GitHub" in the README.md of
+# code-validation. The check is called "validate / validate".
+name: code-validation
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: Shim-Q/code-validation/.github/workflows/code-validation.yml@main

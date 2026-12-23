@@ -11,6 +11,9 @@ Versions follow semantic versioning:
 
 ## Unreleased
 
+- The license is now Apache-2.0 instead of MIT, with a `NOTICE` file and copyright lines in the scripts. Copies taken before
+  this change stay under MIT.
+
 ## 1.0.1 - 2026-12-21
 
 - The README shows the Shim-Q logo. The repository is a template, so it can be copied to your own organization.

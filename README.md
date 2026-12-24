@@ -82,3 +82,9 @@ the build on your own machine. The GUID of a module is derived from its name, so
 
 Do not push directly to `main`. A release is a tag on `main`, like `v1.2.0`, with a GitHub release; see `CHANGELOG.md` for the
 version numbers.
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE). You may use, change and sell the code. When you pass it on outside your
+organization, for example to a client, include `LICENSE` and `NOTICE`, keep the copyright lines in the scripts and state in
+every file you changed that you changed it.

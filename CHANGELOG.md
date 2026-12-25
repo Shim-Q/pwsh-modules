@@ -11,6 +11,8 @@ Versions follow semantic versioning:
 
 ## Unreleased
 
+- The README lists `functionPrefix` as an optional field in the json file of a module.
+
 ## 1.0.0 - 2026-12-24
 
 - First version, under the Apache-2.0 license. Copies taken before this release stay under MIT.

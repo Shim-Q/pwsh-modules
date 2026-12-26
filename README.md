@@ -31,7 +31,7 @@ This creates the source in the layout the build and the code validation expect:
 
 ```text
 src/modules_raw/StorageTools/
-  StorageTools.json     required: majorVersion, author, companyName, copyright, description; optional: releaseNotes
+  StorageTools.json     required: majorVersion, author, companyName, copyright, description; optional: functionPrefix, releaseNotes
   PrivateData.json      optional, becomes PrivateData in the manifest
   Public/Functions/     the exported functions, one function per file, named after the function
   Private/Functions/    internal functions, one function per file

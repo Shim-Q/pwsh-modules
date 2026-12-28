@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shim-Q/.github/main/profile/logo-dark.svg">
-  <img alt="Shim-Q" src="https://raw.githubusercontent.com/Shim-Q/.github/main/profile/logo-light.svg" width="200">
-</picture>
+![Shim-Q](https://raw.githubusercontent.com/Shim-Q/.github/main/profile/logo.png)
 
 # PowerShell modules
 

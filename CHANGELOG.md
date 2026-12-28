@@ -12,6 +12,7 @@ Versions follow semantic versioning:
 ## Unreleased
 
 - The README lists `functionPrefix` as an optional field in the json file of a module.
+- The logo in the README is a plain Markdown image, so Azure DevOps does not show the HTML as text.
 
 ## 1.0.0 - 2026-12-24
 
